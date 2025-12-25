@@ -1,0 +1,27 @@
+{
+  "name": "papaloma-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Papaloma Restaurant Inventory System",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "db:seed": "node src/database/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sql.js": "^1.10.2",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express-validator": "^7.0.1",
+    "multer": "^1.4.5-lts.1",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0"
+  },
+  "keywords": ["inventory", "restaurant", "api", "sqlite"],
+  "author": "Papaloma",
+  "license": "MIT"
+}
